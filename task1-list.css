@@ -1,0 +1,50 @@
+/**
+ * task1: レコード一覧の見た目
+ *
+ * 注意: kintone の class 名は将来変更される可能性があります。
+ * 効かない場合は開発者ツールで実際の要素を確認してください。
+ */
+
+/* 一覧画面上部のアプリツールバー（アプリ名の帯） */
+.gaia-argoui-app-index .gaia-argoui-app-toolbar {
+  background-color: #1565c0 !important;
+}
+
+.gaia-argoui-app-index .gaia-argoui-app-toolbar * {
+  color: #ffffff;
+}
+
+/* レコード表のヘッダー行 */
+.gaia-argoui-app-index .recordlist-gaia thead th {
+  background-color: #e3f2fd;
+}
+
+/* 「全選択」ボタン */
+.task1-select-all-button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: 1px solid #1565c0;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #1565c0;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.task1-select-all-button:hover {
+  background-color: #e3f2fd;
+}
+
+/* チェックボックス列 */
+.task1-checkbox-header,
+.task1-checkbox-cell {
+  width: 40px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.task1-record-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
